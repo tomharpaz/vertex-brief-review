@@ -28,3 +28,7 @@ The same skill works across Claude, ChatGPT, Copilot, Gemini, and other assistan
 ## See it in action
 
 To see what it produces before trying it, open **[examples/sample-output.md](examples/sample-output.md)** — the full review it generated on a sample briefing, with no setup needed.
+
+---
+
+Built with [Claude](https://claude.ai).
