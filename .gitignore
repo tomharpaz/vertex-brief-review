@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Extractor scratch output (default temp dirs and in-place runs)
+brief-review-*/
+text.txt
+structure.json
+assets.txt
